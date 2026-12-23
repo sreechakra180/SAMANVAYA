@@ -1,6 +1,21 @@
 <div align="center">
 
 # SAMANVAYA
+
+<!-- demo:start -->
+[![Watch the demo of SAMANVAYA: Community Scam Intelligence](https://sreechakra180.github.io/project-videos/samanvaya/thumb.jpg)](https://sreechakra180.github.io/project-videos/samanvaya/)
+
+**[Watch the video](https://sreechakra180.github.io/project-videos/samanvaya/)** (2:58, AI voice) · **[MP4 file](https://sreechakra180.github.io/project-videos/samanvaya/video.mp4)** · [Architecture](./ARCHITECTURE.md) · [Narration script](./DEMO_SCRIPT.md)
+
+**Status:** Completed - live tested locally with a temporary demo licence
+
+**Known limits**
+
+- The bundled demo licence.json expired on 30 Nov 2026: renew it with scripts/make_licence.py
+- Reports shown are seeded demo data, not live crime data
+- The classifier's perfect test score comes from a small, partly synthetic sample; do not read it as real-world accuracy
+<!-- demo:end -->
+
 ### Community-Powered Cyber Scam Intelligence Platform
 **"Know before you trust."**
 

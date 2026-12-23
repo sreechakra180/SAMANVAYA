@@ -38,3 +38,5 @@ Samanvaya_*_video_mvp.mp4
 # OS generated
 .DS_Store
 Thumbs.db
+*.db
+*.tmp
