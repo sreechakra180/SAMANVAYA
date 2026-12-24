@@ -5,7 +5,7 @@
 <!-- demo:start -->
 [![Watch the demo of SAMANVAYA: Community Scam Intelligence](https://sreechakra180.github.io/project-videos/samanvaya/thumb.jpg)](https://sreechakra180.github.io/project-videos/samanvaya/)
 
-**[Watch the video](https://sreechakra180.github.io/project-videos/samanvaya/)** (3:08, AI voice) · **[MP4 file](https://sreechakra180.github.io/project-videos/samanvaya/video.mp4)** · [Architecture](./ARCHITECTURE.md) · [Narration script](./DEMO_SCRIPT.md)
+**[Watch the video](https://sreechakra180.github.io/project-videos/samanvaya/)** (3:08, AI voice) · [Google Drive](https://drive.google.com/file/d/1bNw29j1rPgJyu6xhJ9Yh8P0SOM3FOhAc/view) · **[MP4 file](https://sreechakra180.github.io/project-videos/samanvaya/video.mp4)** · [Architecture](./ARCHITECTURE.md) · [Narration script](./DEMO_SCRIPT.md)
 
 **Status:** Completed - live tested locally with a temporary demo licence
 
